@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">P1P3_GHGJ2</string>
+    <string name="p1t1">SUMA DE 2  NUMEROS</string>
+    <string name="p1lbln1">Ingresa el primer numero</string>
+    <string name="p1lbln2">Ingresa el segundo numero</string>
+    <string name="p1h1n1">Primer numero</string>
+    <string name="p1h2n2">Segundo numero</string>
+    <string name="p1blr">El resultado es </string>
+    <string name="p1btn1calcula">CALCULA</string>
+</resources>
